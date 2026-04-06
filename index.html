@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grade 10 Classmates System</title>
+
+    <!-- Pyscript -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Grade 10 Classmates</h1>
+    <p>add to see your classmates easily</p>
+
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="section" placeholder="Section">
+    <input type="text" id="subject" placeholder="Favorite Subject">
+
+    <button class="add" py-click="add_classmate">Add Classmate</button>
+    <button class="show" py-click="show_list">Show List</button>
+
+    <div class="list">
+        <h3>Classmate List</h3>
+        <div id="output"></div>
+    </div>
+</div>
+
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>
